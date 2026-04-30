@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <!-- 微信分享卡片 Meta 标签 -->
+    <meta property="og:title" content="鑫瑞家·栖谷超市｜5月2日11:18 盛大开业" />
+    <meta property="og:description" content="诚邀您莅临开业盛典，吉时启幕，好礼相赠。地址：栖谷生活广场一楼 · 栖谷路88号" />
+    <meta property="og:image" content="https://picsum.photos/id/104/300/300" />   <!-- 🔁 替换为您的真实图片（https） -->
+    <meta property="og:url" content="https://your-domain.com/invitation.html" />   <!-- 🔁 替换为实际部署后的网址 -->
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>鑫瑞家·栖谷超市开业邀请函</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        body {
+            background: #f7f5f0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            line-height: 1.4;
+            color: #2c2a27;
+            padding: 24px 16px 40px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .invitation-card {
+            max-width: 520px;
+            width: 100%;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 48px 32px 56px 32px;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.15), 0 2px 6px rgba(0, 0, 0, 0.02);
+            overflow: hidden;
+        }
+        .card-inner {
+            padding: 32px 28px 44px;
+        }
+        .badge-wrap {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .open-badge {
+            background: #e8e2d4;
+            color: #a5713c;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            padding: 6px 18px;
+            border-radius: 60px;
+            display: inline-block;
+            text-transform: uppercase;
+        }
+        .title-section {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        .store-name {
+            font-size: 2.1rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            color: #1f2e1c;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .store-name-cn {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #a5713c;
+            letter-spacing: 2px;
+            margin-top: 4px;
+        }
+        .grand-opening {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #b57c3a;
+            border-top: 1px solid #e9e2d4;
+            display: inline-block;
+            padding-top: 12px;
+            margin-top: 12px;
+            letter-spacing: 1px;
+        }
+        .info-grid {
+            background: #fefaf5;
+            border-radius: 32px;
+            padding: 20px 24px;
+            margin: 28px 0 24px;
+            border: 1px solid #f0eae0;
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+        .info-icon {
+            font-size: 1.7rem;
+            min-width: 36px;
+            text-align: center;
+            line-height: 1.2;
+        }
+        .info-content {
+            flex: 1;
+        }
+        .info-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #b38f64;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        .info-value {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #2e241f;
+            line-height: 1.3;
+        }
+        .date-sub {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: #7f6b54;
+            margin-top: 4px;
+        }
+        .address-detail {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #3f3328;
+            word-break: break-all;
+        }
+        .address-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+        .action-btn {
+            background: #ffffff;
+            border: 1px solid #ddd2c2;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #7c5e3e;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .action-btn:active {
+            background: #f1ebe2;
+            transform: scale(0.96);
+        }
+        .countdown-section {
+            text-align: center;
+            margin: 32px 0 28px;
+            background: linear-gradient(135deg, #f7f2ea, #ffffff);
+            border-radius: 48px;
+            padding: 16px 12px;
+        }
+        .countdown-label {
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            color: #a28666;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .time-block {
+            background: white;
+            border-radius: 24px;
+            padding: 10px 0;
+            min-width: 70px;
+            border: 1px solid #f0e2d2;
+        }
+        .time-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #b16224;
+            line-height: 1;
+            font-feature-settings: "tnum";
+            font-family: 'Inter', monospace;
+        }
+        .time-unit {
+            font-size: 0.7rem;
+            color: #987f63;
+            margin-top: 5px;
+        }
+        .coming-soon-message {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #c0843c;
+            background: #fff2e6;
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 60px;
+            margin-top: 12px;
+        }
+        .invite-text {
+            text-align: center;
+            margin: 24px 0 32px;
+            font-size: 1rem;
+            font-weight: 450;
+            color: #4b3b2c;
+            border-top: 1px dashed #e2d5c6;
+            padding-top: 28px;
+            line-height: 1.5;
+        }
+        .invite-text strong {
+            color: #b45f2b;
+        }
+        .footer-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .primary-btn, .secondary-btn {
+            flex: 1;
+            min-width: 130px;
+            text-align: center;
+            padding: 14px 12px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.25s;
+            cursor: pointer;
+            border: none;
+        }
+        .primary-btn {
+            background: #c27e3a;
+            color: white;
+            box-shadow: 0 6px 14px rgba(194, 126, 58, 0.25);
+        }
+        .primary-btn:active {
+            background: #a96228;
+            transform: scale(0.97);
+        }
+        .secondary-btn {
+            background: #f3ede6;
+            color: #765a3c;
+            border: 1px solid #e0d2c0;
+        }
+        .secondary-btn:active {
+            background: #e9dfd4;
+            transform: scale(0.97);
+        }
+        .toast-msg {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) scale(0.9);
+            background: #2c2a27e6;
+            backdrop-filter: blur(12px);
+            color: white;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.2s;
+            pointer-events: none;
+        }
+        .toast-msg.show {
+            opacity: 1;
+            transform: translateX(-50%) scale(1);
+        }
+        .small-ornament {
+            text-align: center;
+            margin-top: 24px;
+            opacity: 0.5;
+            font-size: 0.65rem;
+            color: #c8b694;
+        }
+        @media (max-width: 480px) {
+            .card-inner {
+                padding: 24px 20px 36px;
+            }
+            .info-value {
+                font-size: 1.2rem;
+            }
+            .time-number {
+                font-size: 1.6rem;
+            }
+            .time-block {
+                min-width: 60px;
+            }
+            .store-name {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="invitation-card">
+    <div class="card-inner">
+        <div class="badge-wrap">
+            <div class="open-badge">✦ GRAND OPENING ✦</div>
+        </div>
+        <div class="title-section">
+            <div class="store-name">鑫瑞家·栖谷超市</div>
+            <div class="store-name-cn">XINRUIJIA · XIGU MART</div>
+            <div class="grand-opening">盛 大 开 业</div>
+        </div>
+        <div class="info-grid">
+            <div class="info-item">
+                <div class="info-icon">📅</div>
+                <div class="info-content">
+                    <div class="info-label">开业日期</div>
+                    <div class="info-value">2026年5月2日 · 星期六</div>
+                    <div class="date-sub">农历三月廿五  吉庆时刻</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon">⏰</div>
+                <div class="info-content">
+                    <div class="info-label">吉时启幕</div>
+                    <div class="info-value">11:18 AM</div>
+                    <div class="date-sub">良辰吉日 · 盛典启礼</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-content">
+                    <div class="info-label">超市地址</div>
+                    <div class="address-detail" id="storeAddress">栖谷生活广场一楼 · 栖谷路88号</div>
+                    <div class="address-actions">
+                        <button class="action-btn" id="copyAddressBtn">📋 复制地址</button>
+                        <button class="action-btn" id="navigateBtn">🗺️ 地图导航</button>
+                    </div>
+                    <div class="date-sub" style="margin-top: 8px;">（栖谷社区核心位置，停车便捷）</div>
+                </div>
+            </div>
+        </div>
+        <div class="countdown-section">
+            <div class="countdown-label">🎊 距离开幕还有 🎊</div>
+            <div class="countdown-timer" id="countdownTimer">
+                <div class="time-block"><div class="time-number" id="days">00</div><div class="time-unit">DAYS</div></div>
+                <div class="time-block"><div class="time-number" id="hours">00</div><div class="time-unit">HOURS</div></div>
+                <div class="time-block"><div class="time-number" id="minutes">00</div><div class="time-unit">MINUTES</div></div>
+                <div class="time-block"><div class="time-number" id="seconds">00</div><div class="time-unit">SECONDS</div></div>
+            </div>
+            <div id="countdownMessage" class="coming-soon-message" style="display: none;">🌟 今日盛典，恭迎莅临 🌟</div>
+        </div>
+        <div class="invite-text">
+            诚挚邀请您及家人、挚友<br>
+            <strong>共襄盛举 · 悦享新鲜生活</strong><br>
+            开业当日到店尊享<strong>好礼相赠</strong> & 惊喜折扣
+        </div>
+        <div class="footer-buttons">
+            <button class="primary-btn" id="shareBtn">📱 分享邀请函</button>
+            <button class="secondary-btn" id="reminderBtn">⏰ 添加提醒</button>
+        </div>
+        <div class="small-ornament">
+            ～ 鑫瑞家全体同仁 敬候光临 ～
+        </div>
+    </div>
+</div>
+<div id="toastMessage" class="toast-msg">提示文案</div>
+<script>
+    (function() {
+        const TARGET_DATE = new Date(2026, 4, 2, 11, 18, 0);
+        const daysEl = document.getElementById('days');
+        const hoursEl = document.getElementById('hours');
+        const minutesEl = document.getElementById('minutes');
+        const secondsEl = document.getElementById('seconds');
+        const countdownContainer = document.getElementById('countdownTimer');
+        const messageDiv = document.getElementById('countdownMessage');
+        const toast = document.getElementById('toastMessage');
+        let toastTimeout = null;
+        function showToast(msg, duration = 2000) {
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toast.textContent = msg;
+            toast.classList.add('show');
+            toastTimeout = setTimeout(() => { toast.classList.remove('show'); }, duration);
+        }
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const targetTime = TARGET_DATE.getTime();
+            const distance = targetTime - now;
+            if (distance <= 0) {
+                if (countdownContainer) countdownContainer.style.display = 'none';
+                if (messageDiv) { messageDiv.style.display = 'inline-block'; messageDiv.textContent = '🎉 今日盛大开业 11:18 不见不散 🎉'; }
+                return;
+            }
+            if (countdownContainer) countdownContainer.style.display = 'flex';
+            if (messageDiv) messageDiv.style.display = 'none';
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (24 * 60 * 60 * 1000)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (60 * 60 * 1000)) / (1000 * 60));
+            const seconds = Math.floor((distance % (60 * 1000)) / 1000);
+            if (daysEl) daysEl.textContent = days < 10 ? '0' + days : days;
+            if (hoursEl) hoursEl.textContent = hours < 10 ? '0' + hours : hours;
+            if (minutesEl) minutesEl.textContent = minutes < 10 ? '0' + minutes : minutes;
+            if (secondsEl) secondsEl.textContent = seconds < 10 ? '0' + seconds : seconds;
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        const addressElement = document.getElementById('storeAddress');
+        const copyBtn = document.getElementById('copyAddressBtn');
+        function copyAddressToClipboard() {
+            let addressText = addressElement ? addressElement.innerText : '栖谷生活广场一楼 · 栖谷路88号';
+            const fullText = `【鑫瑞家·栖谷超市】开业地址：${addressText}。开业时间：2026年5月2日 11:18`;
+            navigator.clipboard.writeText(fullText).then(() => showToast('✅ 地址已复制，欢迎光临！', 1800))
+                .catch(() => { const ta = document.createElement('textarea'); ta.value = fullText; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast('📋 地址已复制', 1600); });
+        }
+        if (copyBtn) copyBtn.addEventListener('click', copyAddressToClipboard);
+        const navigateBtn = document.getElementById('navigateBtn');
+        if (navigateBtn) {
+            navigateBtn.addEventListener('click', function() {
+                let address = addressElement ? addressElement.innerText : '栖谷生活广场一楼·栖谷路88号';
+                const searchAddress = `鑫瑞家栖谷超市 ${address}`;
+                const amapUrl = `https://uri.amap.com/search?keyword=${encodeURIComponent(searchAddress)}&callnative=1`;
+                const appleUrl = `http://maps.apple.com/?q=${encodeURIComponent(searchAddress)}`;
+                const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+                if (isIOS) { window.location.href = appleUrl; setTimeout(() => showToast('若无法打开地图，可复制地址手动导航', 2000), 500); }
+                else { window.open(amapUrl, '_blank'); setTimeout(() => showToast('正在打开地图，如无反应请复制地址搜索', 2500), 600); }
+            });
+        }
+        const shareBtn = document.getElementById('shareBtn');
+        if (shareBtn) {
+            shareBtn.addEventListener('click', async function() {
+                const shareData = { title: '鑫瑞家·栖谷超市开业邀请', text: '诚邀您出席5月2日11:18鑫瑞家栖谷超市开业盛典！', url: window.location.href };
+                if (navigator.share) { try { await navigator.share(shareData); showToast('✨ 感谢分享', 1500); } catch(e) { if(e.name !== 'AbortError') showToast('分享取消', 1500); } }
+                else { const invitationText = `🎊 开业邀请函 🎊\n鑫瑞家·栖谷超市 5月2日 11:18盛大开业！\n地址：${addressElement ? addressElement.innerText : '栖谷生活广场一楼'}\n邀请链接：${window.location.href}`;
+                    navigator.clipboard.writeText(invitationText).then(() => showToast('📎 邀请信息已复制，可转发给朋友', 1800)).catch(() => alert('请手动复制链接发送')); }
+            });
+        }
+        const reminderBtn = document.getElementById('reminderBtn');
+        if (reminderBtn) {
+            reminderBtn.addEventListener('click', function() {
+                const startDate = new Date(2026, 4, 2, 11, 18, 0);
+                const endDate = new Date(2026, 4, 2, 13, 30, 0);
+                const formatDateTime = (d) => `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}T${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}00`;
+                const startUTC = formatDateTime(startDate);
+                const endUTC = formatDateTime(endDate);
+                const ics = `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Xinruijia//Invitation//CN\nBEGIN:VEVENT\nUID:${Date.now()}@xinruijia.com\nDTSTAMP:${startUTC}\nDTSTART:${startUTC}\nDTEND:${endUTC}\nSUMMARY:鑫瑞家·栖谷超市开业盛典\nDESCRIPTION:地点：${addressElement?addressElement.innerText:'栖谷生活广场一楼'}\\n诚挚邀请您莅临开业典礼，11:18吉时启幕。\nLOCATION:${addressElement?addressElement.innerText:'栖谷生活广场一楼'}\nEND:VEVENT\nEND:VCALENDAR`;
+                const blob = new Blob([ics], {type: 'text/calendar'});
+                const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'xinruijia_opening.ics'; document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(a.href);
+                showToast('📅 日历文件已下载，点击添加提醒', 2200);
+            });
+        }
+        const card = document.querySelector('.invitation-card');
+        if(card){ card.style.opacity='0'; card.style.transform='translateY(12px)'; setTimeout(()=>{ card.style.transition='opacity 0.6s, transform 0.5s'; card.style.opacity='1'; card.style.transform='translateY(0)'; },20); }
+    })();
+</script>
+</body>
+</html>
